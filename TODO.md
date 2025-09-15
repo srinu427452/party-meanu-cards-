@@ -1,0 +1,3 @@
+- [ ] Implement App.jsx with state management for filters, selected dishes, and ingredient modal
+- [ ] Add filtering logic for dishes based on category, search, and veg only
+- [ ] Render Filters, DishList, selected dishes section, and IngredientModal
